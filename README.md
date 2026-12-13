@@ -163,31 +163,6 @@ ProjectAndroidCekBB/
 
 ---
 
-## Screenshot Tampilan Aplikasi
-
-Screenshot tampilan aplikasi belum disertakan pada repository ini. Untuk
-menambahkan, jalankan aplikasi lalu ambil tangkapan layar, simpan gambarnya ke
-folder `docs/screenshots/`, dan tambahkan pada bagian ini.
-
-<!-- Contoh penambahan screenshot:
-![Halaman Input](docs/screenshots/input.png)
-![Halaman Hasil](docs/screenshots/hasil.png)
--->
-
----
-
-## Identitas Pembuat
-
-| Keterangan | Data |
-| --- | --- |
-| Nama | Satrio Wibowo |
-| Kelas | XII PPLG A |
-| Nomor Absen | 32 |
-| Jurusan | Pengembangan Perangkat Lunak dan Gim (PPLG) |
-| Sekolah | SMK Negeri 2 Surakarta |
-
----
-
 ## Lisensi
 
 Proyek ini dibuat untuk keperluan pembelajaran dan tugas sekolah.
