@@ -1,0 +1,44 @@
+# Gradle
+.gradle/
+/build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.hprof
+captures/
+.externalNativeBuild/
+.cxx/
+.navigation/
+
+# Konfigurasi lokal (JANGAN diunggah karena berisi path SDK lokal)
+local.properties
+
+# Keystore / file penandatanganan (rahasia)
+*.jks
+*.keystore
+signing.properties
+keystore.properties
+
+# Output build & file sementara
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+release/
+debug/
+
+# Log & file sistem
+*.log
+.DS_Store
+Thumbs.db
+
+# Native libraries
+obj/
+libs/*.so
