@@ -70,20 +70,6 @@ Fitur yang tersedia pada aplikasi ini:
 
 ---
 
-## Teknologi dan Bahasa Pemrograman
-
-| Kategori | Keterangan |
-| --- | --- |
-| Bahasa pemrograman | Java |
-| Platform | Android |
-| Build system | Gradle (Kotlin DSL `.kts`) |
-| Android Gradle Plugin | 8.11.2 |
-| Gradle Wrapper | 8.13 |
-| Compile SDK / Target SDK | 36 |
-| Minimum SDK | 24 (Android 7.0) |
-| Arsitektur komponen | Activity (AndroidX) |
-| Library utama | AndroidX AppCompat, Material Components, ConstraintLayout, Activity |
-
 ---
 
 ## Software yang Digunakan
