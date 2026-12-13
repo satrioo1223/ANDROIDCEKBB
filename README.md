@@ -70,8 +70,6 @@ Fitur yang tersedia pada aplikasi ini:
 
 ---
 
----
-
 ## Software yang Digunakan
 
 - **Android Studio** – untuk membuka, mengedit, dan menjalankan proyek.
